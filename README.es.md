@@ -14,7 +14,9 @@ Las plazas son espacios públicos de encuentro y reunión.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2309/actions).
 
